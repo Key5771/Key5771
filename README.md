@@ -30,28 +30,26 @@ Here are some ideas to get you started:
 <br>
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%20hr%2044%20mins-blue?style=flat)
-
-![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-5-blue?style=flat)
 
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                1174 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   06.42 % 
-🌆 Daytime                5999 commits        ████████░░░░░░░░░░░░░░░░░   32.82 % 
-🌃 Evening                9722 commits        █████████████░░░░░░░░░░░░   53.18 % 
-🌙 Night                  1386 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   07.58 % 
+🌞 Morning                1462 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   06.56 % 
+🌆 Daytime                6838 commits        ████████░░░░░░░░░░░░░░░░░   30.68 % 
+🌃 Evening                12135 commits       ██████████████░░░░░░░░░░░   54.45 % 
+🌙 Night                  1851 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   08.31 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
 ```text
-Monday                   2108 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.53 % 
-Tuesday                  2540 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.89 % 
-Wednesday                2508 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.72 % 
-Thursday                 4922 commits        ███████░░░░░░░░░░░░░░░░░░   26.92 % 
-Friday                   2347 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.84 % 
-Saturday                 2349 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.85 % 
-Sunday                   1507 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   08.24 % 
+Monday                   2792 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.53 % 
+Tuesday                  3591 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.11 % 
+Wednesday                3023 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.56 % 
+Thursday                 6066 commits        ███████░░░░░░░░░░░░░░░░░░   27.22 % 
+Friday                   2688 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.06 % 
+Saturday                 2589 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.62 % 
+Sunday                   1537 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   06.90 % 
 ```
 
 
